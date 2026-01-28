@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Luis Ugarte 👋
+**Full Stack Software Engineer based in Miami, FL**
 
-<!--
-**ltugarte/ltugarte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I specialize in building scalable e-commerce architectures, internal ERP systems, and mobile applications.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on **Advanced Shopify Integrations & Mobile Apps**
+- 💻 **My Stack:**
+  - **Frontend:** Angular (v14+), React, Vue.js
+  - **Backend:** Node.js, Express, Python, PHP
+  - **Mobile:** Android/iOS (Native & Hybrid)
+  - **Data:** MongoDB, MySQL, Firebase
+- 📫 **Contact:** codeugarte@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+⭐️ *Focusing on clean code, performance optimization, and seamless API integrations.*
